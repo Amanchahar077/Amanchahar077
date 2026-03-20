@@ -67,6 +67,4 @@ Billing Workspace
 Next.js + Tailwind + Framer Motion
 🤝 Let’s Build Something Amazing
 <p align="center"> 💡 Open to collaborations, startups & AI projects <br><br> 📩 amanchahar828@gmail.com </p>
-⚡ Signature
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=Amanchahar077&label=Profile%20Views&color=blue&style=flat" /> </p>
 
