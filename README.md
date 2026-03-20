@@ -58,10 +58,7 @@ Billing Workspace
 📜 Generative AI Professional — Oracle
 📜 DSA, Java, Git Certifications
 
-🌍 Portfolio Integration
 
-🚀 Coming Soon: Personal Portfolio Website
-(You can later link your deployed projects here)
 
 # Future stack idea
 Next.js + Tailwind + Framer Motion
