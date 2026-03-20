@@ -1,6 +1,3 @@
-## Hi there 👋
-
-
 🚀 Aman Chahar — AI-Powered Full Stack Developer
 <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Aman%20Chahar&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/> </p> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=900&lines=🚀+Full+Stack+Developer+(MERN);🤖+AI+Product+Builder;💡+Turning+Ideas+Into+Scalable+Products;🔥+200%2B+DSA+Problems+Solved"/> </p>
 🌐 Digital Presence
