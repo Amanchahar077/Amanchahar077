@@ -39,8 +39,7 @@ Billing Workspace
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,figma" />
 
 </p>
-📊 GitHub Intelligence
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Amanchahar077&show_icons=true&theme=tokyonight&hide_border=true" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amanchahar077&theme=tokyonight&hide_border=true" /> </p>
+
 🧬 3D Contribution Graph
 <p align="center"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Amanchahar077&theme=tokyonight" /> </p>
 🏆 Achievements
